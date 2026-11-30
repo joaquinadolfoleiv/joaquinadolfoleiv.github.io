@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.joaquinadolfoleiv.twa",
+    "sha256_cert_fingerprints": ["CD:98:F4:B3:86:C0:99:1A:A4:E3:9F:46:49:FD:31:70:EC:9A:8B:2A:51:F9:70:85:32:41:E3:BE:88:B0:0E:69"]
+  }
+}]
